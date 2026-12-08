@@ -2,6 +2,7 @@
 
 import {useEffect} from "react";
 import Link from "next/link";
+import TopicPage from "@/components/TopicPage";
 
 export default function Page() {
 
@@ -26,41 +27,72 @@ export default function Page() {
     }, []);
 
     return (
-        <>
-            <div className="main-content">
-                <div>
-                    <h1>Estate</h1>
-                    <h2>Querbeet - Individuell - Marktresistent</h2>
-
-                    <h3>Relevante Entwicklungen zu</h3>
-
-                    <p>
-                        Wohnen, Leben, Arbeiten, Tourismus, Hospitality, Social, Health, Care, Nachhaltigkeit und
-                        Ökologie<br/><br/>
-
-                        Hier werden die unterschiedlichen professionellen Adressaten zu Individualentwicklungen
-                        innerhalb
-                        der EU und der TR aus der Kooperation Jörg & Jörg animiert, akquiriert und mit unseren
-                        Möglichkeiten
-                        verknüpft. Immer anders und unique und alles aus unserer Feder. Wir machen nur, was uns Spaß
-                        bringt,
-                        was wir für gesellschaftsfähig befinden und was sich unlängst als nachhaltig auch erwiesen
-                        hat.<br/><br/>
-
-                        Immer anders und unique und alles aus unserer Feder.<br/>
-                        Wir machen nur, was uns Spaß bringt, und deshalb fühlen wir uns klasse.<br/>
-                        Neu und anders, out of the box, richtig wichtig und trotzdem top professional.<br/><br/>
-
-                        Willkommen bei FamilyLike.
-                    </p>
-
-
-                    {/*<a target="_blank" href="https://canva.link/f1fw6wxo24kap1n">*/}
-                    {/*	<button className="my-4!">Item 2.6.10 - Maritim</button>*/}
-                    {/*</a>*/}
-
-                </div>
-                <div className="polaroid-gallery py-8!">
+        <TopicPage
+            theme="violet"
+            title="INDIVIDUAL DEVELOPMENTS"
+            intro={[
+                "NATIONAL / INTERNATIONAL",
+                "Wohnen. Leben. Arbeiten.",
+                "Tourismus. Hospitality.",
+                "Social. Health. Care.",
+                "Nachhaltigkeit. Ökologie.",
+                "Immer anders. Immer unique.",
+                "Individuelle Entwicklungen innerhalb der Europäischen Union und der Türkei.",
+                "Unterschiedlichste Aufgabenstellungen, unterschiedlichste Standorte, unterschiedlichste Herausforderungen.",
+                "Keine Lösungen von der Stange.",
+                "Alles aus unserer Feder.",
+            ]}
+            sections={[
+                {
+                    heading: "Wir denken rückwärts.",
+                    paragraphs: [
+                        "Und kommen dadurch weiter nach vorne.",
+                        "Was wird tatsächlich gebraucht?",
+                        "Wer sind die zukünftigen Nutzer?",
+                        "Wer sind die geeigneten Betreiber?",
+                        "Welche Erträge lassen sich nachhaltig erwirtschaften?",
+                        "Erst daraus leiten wir ab, was entwickelt werden sollte und was es kosten darf.",
+                        "Denn nicht der errichtete, sondern der sinnvoll genutzte und wirtschaftlich funktionierende Quadratmeter entscheidet über den langfristigen Erfolg einer Unternehmung.",
+                        "Wir verbinden Nutzer, Betreiber und Investoren mit den erforderlichen Expertisen aus Architektur, Ingenieurwesen, Finanzierung, Ökologie und Nachhaltigkeit.",
+                        "Von der ersten Idee bis zum dauerhaft funktionierenden Betrieb.",
+                        "Seit Jahrzehnten unser berufliches Spektrum.",
+                    ],
+                },
+                {
+                    heading: "Gesellschaftlich wertvoll. Wirtschaftlich tragfähig.",
+                    paragraphs: [
+                        "Warum sollten gesellschaftlich wichtige Leistungen unbezahlbar werden?",
+                        "Warum entwickeln wir nicht konsequent weiter, was andernorts längst besser, menschlicher und wirtschaftlicher funktioniert?",
+                        "Wir wollen gesellschaftliche Herausforderungen nicht lediglich verwalten, sondern mit intelligenten Entwicklungen zu deren Lösung beitragen.",
+                        "Ökonomische, ökologische und soziale Werthaltigkeit gehören für uns untrennbar zusammen.",
+                        "Wirtschaftlicher Erfolg und gesellschaftliche Verantwortung müssen sich nicht ausschließen.",
+                    ],
+                },
+                {
+                    heading: "Out of the Box. Inside the Business.",
+                    paragraphs: [
+                        "Wir machen nur, was uns Spaß bringt, was wir für gesellschaftlich sinnvoll befinden und was sich als nachhaltig und wirtschaftlich tragfähig erweist.",
+                        "Das ist unsere Motivation. Unser Antrieb.",
+                        "Neu und anders.",
+                        "Gesellschaftlich relevant.",
+                        "Ökologisch verantwortungsvoll.",
+                        "Ökonomisch durchdacht.",
+                        "Und bei allem, was wir tun: Top Professional.",
+                    ],
+                },
+            ]}
+            closing={[
+                "Du denkst ähnlich?",
+                "Du suchst andere Wege?",
+                "Du möchtest Außergewöhnliches verwirklichen?",
+                "Vielleicht passen wir ja zueinander.",
+                "Entdecke deine Möglichkeiten.",
+                "Willkommen bei FamilyLike.",
+            ]}
+        >
+            <section className="w-full bg-violet-950 px-6 py-14 md:py-20">
+                <h2 className="text-center text-3xl font-bold text-white sm:text-4xl">Unsere Entwicklungen</h2>
+                <div className="polaroid-gallery py-8">
                     {/*<Link href="#">*/}
                     {/*    <img src="/img/eschenhof-potential.jpg" alt="2.6.1" className="grayscale-100"/>*/}
                     {/*    <p>*/}
@@ -141,8 +173,7 @@ export default function Page() {
                         </p>
                     </Link>
                 </div>
-
-            </div>
-        </>
+            </section>
+        </TopicPage>
     );
 }

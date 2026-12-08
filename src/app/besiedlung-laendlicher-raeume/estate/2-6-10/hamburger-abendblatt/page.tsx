@@ -11,7 +11,7 @@ export default function Page() {
                            className="w-full h-auto"/>
                 </div>
 
-                <Link href="/besiedlung-laendlicher-raeume/estate/2-6-10/" className="p-4!"><button>Zurück</button></Link>
+                <Link href="/besiedlung-laendlicher-raeume/estate/2-6-10/" className="p-4"><button>Zurück</button></Link>
 
                 <div className="max-w-3xl mx-auto px-4 py-8 space-y-6 leading-relaxed">
                     <header className="space-y-2">
@@ -99,7 +99,7 @@ export default function Page() {
                     </section>
                 </div>
 
-                <Link href="/besiedlung-laendlicher-raeume/estate/2-6-10/" className="p-4!"><button>Zurück</button></Link>
+                <Link href="/besiedlung-laendlicher-raeume/estate/2-6-10/" className="p-4"><button>Zurück</button></Link>
             </div>
         </>
     )

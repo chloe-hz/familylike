@@ -61,7 +61,7 @@ export default function Page() {
                     alt="Estate interactive plan"
                     areas={estateAreas}
                 />
-                <Link href="/besiedlung-laendlicher-raeume/estate/" className="p-4! flex-1"><button>Zurück</button></Link>
+                <Link href="/besiedlung-laendlicher-raeume/estate/" className="p-4 flex-1"><button>Zurück</button></Link>
             </div>
         </>
     );

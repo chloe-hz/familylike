@@ -1,8 +1,6 @@
 import type {Metadata} from "next";
 import {Geist, Geist_Mono, Montserrat} from "next/font/google";
 import "./globals.css";
-import "./countdown.css";
-import "./landing_style.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Viewport } from "next";

@@ -6,8 +6,8 @@ import LanguageMenu from "@/components/LanguageMenu";
 
 export default function Navbar() {
     return (
-        <div className="nav hidden! md:flex!">
-            <Link href="/" className="mr-auto!"><img id="logo" src="/img/logo.png" alt="Logo" /></Link>
+        <div className="nav hidden md:flex">
+            <Link href="/" className="mr-auto"><img id="logo" src="/img/logo.png" alt="Logo" /></Link>
 
             {/*<LanguageMenu />*/}
 

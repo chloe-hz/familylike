@@ -1,4 +1,9 @@
+@layer theme, base, legacy, components, utilities;
+@layer legacy.base, legacy.countdown, legacy.landing;
+
 @import "tailwindcss";
+@import "./countdown.css" layer(legacy.countdown);
+@import "./landing_style.css" layer(legacy.landing);
 
 @source "../components/**/*.{ts,tsx}";
 @source "../app/**/*.{ts,tsx}";
@@ -22,7 +27,7 @@
     }
 }
 
-@layer legacy {
+@layer legacy.base {
     :root {
         --background: #ffffff;
         --foreground: #171717;
@@ -198,7 +203,7 @@
         padding: 0;
     }
 
-    .container {
+    .legacy-content-container {
         padding: 1rem 1rem;
     }
 

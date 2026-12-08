@@ -24,7 +24,7 @@ export default function Page() {
                     Das halten wir fair.
                 </p>
 
-                <Link href="/besiedlung-laendlicher-raeume/estate/2-6-10/" className="p-4!"><button>Zurück</button></Link>
+                <Link href="/besiedlung-laendlicher-raeume/estate/2-6-10/" className="p-4"><button>Zurück</button></Link>
 
                 <div className="flex w-full h-full justify-center items-center flex-wrap gap-16">
                     <Image src="/img/Modell-Archipelvariante-Beleuchtung.jpg" alt="Archivpelvariante-Beleuchtung" width="0" height="0" sizes="100vw" className="w-full h=auto"/>
@@ -36,7 +36,7 @@ export default function Page() {
                     <Image src="/img/Modell2.jpg" alt="Modell2" width="0" height="0" sizes="100vw" className="w-full h=auto"/>
                 </div>
 
-                <Link href="/besiedlung-laendlicher-raeume/estate/2-6-10/" className="p-4!"><button>Zurück</button></Link>
+                <Link href="/besiedlung-laendlicher-raeume/estate/2-6-10/" className="p-4"><button>Zurück</button></Link>
 
             </div>
         </>

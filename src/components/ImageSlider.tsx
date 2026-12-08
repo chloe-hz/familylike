@@ -7,6 +7,7 @@ interface ImageSliderProps {
     afterImage: string;
     beforeAlt?: string;
     afterAlt?: string;
+    sliderLabel?: string;
 }
 
 export default function ImageSlider({
@@ -14,6 +15,7 @@ export default function ImageSlider({
                                         afterImage,
                                         beforeAlt = "Before",
                                         afterAlt = "After",
+                                        sliderLabel = "Bildvergleich vor und nach der Entwicklung",
                                     }: ImageSliderProps) {
     const [sliderPosition, setSliderPosition] = useState<number>(50);
 
@@ -63,6 +65,7 @@ export default function ImageSlider({
                 max="100"
                 value={sliderPosition}
                 onChange={handleSliderChange}
+                aria-label={sliderLabel}
                 className="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-30 m-0 custom-slider-thumb"
             />
         </div>

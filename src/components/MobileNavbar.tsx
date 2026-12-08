@@ -15,7 +15,7 @@ export default function MobileNavbar() {
         <div
             className="md:hidden sticky top-0 z-1000 w-full bg-white">
             {/* Header Area */}
-            <div className="flex items-center justify-between p-3! px-5">
+            <div className="flex items-center justify-between p-3 px-5">
                 <img id="logo" src="/img/logo.png" alt="Logo" className="h-12 w-auto"/>
 
                 <div className={"flex items-center gap-2"}>
@@ -39,25 +39,25 @@ export default function MobileNavbar() {
 
             {/* Mobile Navigation Links */}
             {isMenuOpen && (
-                <div className="flex flex-col px-3! py-2! ml-auto! text-end w-fit">
+                <div className="flex flex-col px-3 py-2 ml-auto text-end w-fit">
                     <Link
                         href="/"
                         onClick={() => setIsMenuOpen(false)}
-                        className="pb-2! text-dark-blue hover:text-hover font-semibold text-2xl"
+                        className="pb-2 text-dark-blue hover:text-hover font-semibold text-2xl"
                     >
                         Home
                     </Link>
                     {/*<Link*/}
                     {/*    href="/team"*/}
                     {/*    onClick={() => setIsMenuOpen(false)}*/}
-                    {/*    className="pb-2! text-dark-blue hover:text-hover font-semibold text-2xl"*/}
+                    {/*    className="pb-2 text-dark-blue hover:text-hover font-semibold text-2xl"*/}
                     {/*>*/}
                     {/*    Team*/}
                     {/*</Link>*/}
                     {/*<Link*/}
                     {/*    href="/contact"*/}
                     {/*    onClick={() => setIsMenuOpen(false)}*/}
-                    {/*    className="pb-2! text-dark-blue hover:text-hover font-semibold text-2xl"*/}
+                    {/*    className="pb-2 text-dark-blue hover:text-hover font-semibold text-2xl"*/}
                     {/*>*/}
                     {/*    Kontakt*/}
                     {/*</Link>*/}
