@@ -1,30 +1,34 @@
+import Link from "next/link";
 import ImageSlider from "@/components/ImageSlider";
-import TopicPage from "@/components/TopicPage";
 
 export default function Page() {
     return (
-        <TopicPage
-            theme="emerald"
-            layout="featured"
-            eyebrow="Revitalisierung im ländlichen Raum"
-            heroSubheading="National/International"
-            title="Mach was aus dir!"
-            intro={[
-                "Du bist ein ländlicher Standort aus der Landwirtschaft, der Pferdewirtschaft oder dem Gewerbe?",
-                "Keine wirkliche Zukunftsperspektive? Keine gescheite Idee, was aus dir werden könnte?",
-                "Mach dir keine Gedanken – darüber haben wir bereits nachgedacht.",
-                "Vielleicht schlummern in dir Möglichkeiten, von denen du bislang nichts ahnst.",
-                "Vielleicht gibt es aber auch schon Ideen, und du fragst dich, wie sie sich verwirklichen lassen.",
-                "Entdecke deine Möglichkeiten.",
-            ]}
-            introAccentIndex={5}
-            sections={[]}
-            closingHeading="Neugierig geworden?"
-            closing={[
-                "Ob deine Möglichkeiten, deine Vorstellungen und unsere Konzepte zueinander passen, lässt sich gemeinsam herausfinden.",
-            ]}
-            closingHighlight="Vielleicht passen wir ja zueinander."
-            heroMedia={(
+        <main className="main-content">
+            <section className="grid w-full items-center gap-8 px-6 py-12 md:py-16 lg:grid-cols-2">
+                <div className="mx-auto max-w-2xl">
+                    <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-emerald-800">
+                        Revitalisierung im ländlichen Raum
+                    </p>
+                    <p className="mb-6 text-sm font-semibold uppercase tracking-[0.2em] text-neutral-500">
+                        National/International
+                    </p>
+                    <h1 className="mb-6 text-4xl font-bold leading-tight text-neutral-900 sm:text-5xl">
+                        Mach was aus dir!
+                    </h1>
+                    <div className="space-y-4 text-lg text-neutral-700">
+                        <p>
+                            Du bist ein ländlicher Standort aus der Landwirtschaft, der Pferdewirtschaft oder dem Gewerbe?
+                        </p>
+                        <p>Keine wirkliche Zukunftsperspektive?</p>
+                        <p>Keine gescheite Idee, was aus dir werden könnte?</p>
+                        <p>Mach dir keine Gedanken – darüber haben wir bereits nachgedacht.</p>
+                        <p>Vielleicht schlummern in dir Möglichkeiten, von denen du bislang nichts ahnst.</p>
+                        <p className="font-semibold text-emerald-900">
+                            Vielleicht gibt es aber auch schon Ideen, und du fragst dich, wie sie sich verwirklichen lassen.
+                        </p>
+                        <p>Entdecke deine Möglichkeiten.</p>
+                    </div>
+                </div>
                 <div className="w-full overflow-hidden rounded-2xl bg-neutral-900 shadow-xl">
                     <video
                         controls
@@ -37,8 +41,7 @@ export default function Page() {
                         Dein Browser unterstützt dieses Videoformat nicht.
                     </video>
                 </div>
-            )}
-        >
+            </section>
 
             <section className="w-full bg-stone-100 px-6 py-12 md:py-16">
                 <div className="mx-auto max-w-6xl">
@@ -157,7 +160,7 @@ export default function Page() {
                             Wir entwickeln nicht nur Immobilien, sondern dauerhaft funktionsfähige Lebensumgebungen.
                         </p>
                         <p>
-                            Die dafür erforderlichen professionellen Expertisen bleiben über ein übergeordnetes Management
+                            Die dafür erforderlichen professionellen Expertisen bleiben durch ein übergeordnetes Management
                             dauerhaft mit den Standorten verbunden.
                         </p>
                         <p>
@@ -168,6 +171,25 @@ export default function Page() {
                 </div>
             </section>
 
-        </TopicPage>
+            <section className="w-full bg-stone-100 px-6 py-14 text-center md:py-20">
+                <div className="mx-auto max-w-3xl">
+                    <h2 className="text-3xl font-bold text-neutral-900 sm:text-4xl">Neugierig geworden?</h2>
+                    <div className="mt-6 text-lg leading-relaxed text-neutral-700">
+                        <p>
+                            Ob deine Möglichkeiten, deine Vorstellungen und unsere Konzepte zueinander passen, lässt sich gemeinsam herausfinden.
+                        </p>
+                    </div>
+                    <p className="mt-3 text-xl font-semibold text-emerald-900">
+                        Vielleicht passen wir ja zueinander.
+                    </p>
+                    <Link
+                        href="/contact"
+                        className="mt-8 inline-flex rounded-full px-7 py-3 font-semibold text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-emerald-900 hover:bg-emerald-800 focus-visible:outline-emerald-900"
+                    >
+                        Nimm gerne Kontakt zu uns auf.
+                    </Link>
+                </div>
+            </section>
+        </main>
     );
 }

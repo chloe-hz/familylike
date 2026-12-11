@@ -13,10 +13,10 @@ export default function Page() {
                         Da geht nix verloren.<br/>
                         Da kümmert man sich.<br/>
                         Da bist du gut aufgehoben.<br/><br/>
+                    </p>
 
-                        Earlier KickOff than expected. But it is important to secure a fascinating project.<br/><br/>
-
-                        Tentative recipient: mate.matt@posteo.de<br/><br/>
+                    <p>Earlier KickOff than expected. But it is important to secure a fascinating project.<br/>
+                        Tentative recipient: <a href="mailto:mate.matt@posteo.de">mate.matt@posteo.de</a><br/><br/>
 
                         You don&apos;t get lost.<br/>
                         You are being taken care of.<br/>
