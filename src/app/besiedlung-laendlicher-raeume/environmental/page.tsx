@@ -70,20 +70,20 @@ export default function Page() {
                             FamilyLike verbindet Energieerzeuger, Anlagenbetreiber, nachhaltige Unternehmungen, Liegenschaftseigentümer, Dorfgemeinschaften und kommunale Verantwortungsträger.
                         </p>
                         <p>
-                            Dabei geht es nicht allein um einzelne Liegenschaften, sondern um die Entwicklung ganzer Dörfer und ihrer Umgebung.
+                            Dabei geht es nicht allein um einzelne Liegenschaften, sondern um die Entwicklung ganzer Dorflandschaften und ihrer Umgebung.
                         </p>
                         <p>
                             Vorhandene Ressourcen nutzen. Regionale Wertschöpfung stärken. Gemeinschaftliche Versorgung organisieren. Neue Lebensqualität schaffen.
                         </p>
                         <p>
-                            Du möchtest solche Entwicklungen in deiner Gemeinde initiieren, dir fehlt aber das GEWUSST WIE?
+                            Du möchtest solche Entwicklungen in deiner Gemeinde oder Deiner Region initiieren, dir fehlt aber das GEWUSST WIE?
                         </p>
                         <p>Dann lass uns miteinander sprechen.</p>
                     </div>
                 </div>
             </section>
 
-            <section className="w-full px-6 py-14 md:py-20 bg-teal-50">
+            <section className="w-full px-6 py-14 md:py-20">
                 <div className="mx-auto max-w-4xl">
                     <h2 className="text-3xl font-bold leading-tight sm:text-4xl text-neutral-900">
                         Leuchttürme gehören nicht ins Museum.
@@ -102,7 +102,7 @@ export default function Page() {
 
             <section className="w-full px-6 py-14 text-center md:py-20 bg-teal-50">
                 <div className="mx-auto max-w-3xl space-y-4 text-lg leading-relaxed text-neutral-700">
-                    <p>Was könnte aus deiner Unternehmung, deinem Dorf oder deiner Gemeinde werden?</p>
+                    <p>Was könnte aus deiner Unternehmung, deinem Dorf oder deiner Region werden?</p>
                     <p>Vielleicht passen wir ja zueinander.</p>
                     <p>Entdecke deine Möglichkeiten.</p>
                     <Link

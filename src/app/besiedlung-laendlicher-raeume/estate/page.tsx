@@ -39,7 +39,6 @@ export default function Page() {
                         INDIVIDUAL DEVELOPMENTS
                     </h1>
                     <div className="mt-8 space-y-4 text-lg leading-relaxed text-neutral-700">
-                        <p>NATIONAL / INTERNATIONAL</p>
                         <p>Wohnen. Leben. Arbeiten.</p>
                         <p>Tourismus. Hospitality.</p>
                         <p>Social. Health. Care.</p>
@@ -58,10 +57,9 @@ export default function Page() {
             <section className="w-full px-6 py-14 md:py-20 bg-white">
                 <div className="mx-auto max-w-4xl">
                     <h2 className="text-3xl font-bold leading-tight sm:text-4xl text-neutral-900">
-                        Wir denken rückwärts.
+                        Wir denken rückwärts und kommen dadurch weiter nach vorne.
                     </h2>
                     <div className="mt-8 space-y-5 text-lg leading-relaxed text-neutral-700">
-                        <p>Und kommen dadurch weiter nach vorne.</p>
                         <p>Was wird tatsächlich gebraucht?</p>
                         <p>Wer sind die zukünftigen Nutzer?</p>
                         <p>Wer sind die geeigneten Betreiber?</p>
